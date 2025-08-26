@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco de Notas Avançado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+       <center><img src="https://www.sp.senai.br/images/senai.svg" alt="Logo do SENAI" class="logo" height="120" width="auto"></center>
+        <h1>Bloco de Notas Avançado</h1>
+
+        <div class="blocos">
+            <!-- Bloco 1: Nota 1 -->
+            <div class="bloco">
+                <textarea id="nota1" class="nota" placeholder="Escreva sua primeira nota aqui..."></textarea>
+                <button id="limpar1" class="btn limpar-btn">Limpar Nota 1</button>
+                <p class="contador">Caracteres: <span id="caracteres-nota1">0</span></p>
+            </div>
+
+            <!-- Bloco 2: Nota 2 -->
+            <div class="bloco">
+                <textarea id="nota2" class="nota" placeholder="Escreva sua segunda nota aqui..."></textarea>
+                <button id="limpar2" class="btn limpar-btn">Limpar Nota 2</button>
+                <p class="contador">Caracteres: <span id="caracteres-nota2">0</span></p>
+            </div>
+        </div>
+
+        <!-- Botão para exportar Nota 1 -->
+        <button id="exportar" class="btn exportar-btn">Exportar Nota 1 (.txt)</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
